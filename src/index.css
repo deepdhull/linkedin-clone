@@ -1,0 +1,42 @@
+/*styling my body and ading the scroll bars in the x and y direction 
+scroll means it will be seen in the right side and hidden means scroll work but scroll bar will be hideen*/
+body{
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+:root,
+body,
+html {
+background-color:#f5f5f5;
+box-sizing:border-box;
+}
+div,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+header,
+html,
+i,
+img,
+label,
+i,
+nav,
+p,
+small,
+span,
+ul {
+    margin:0;
+    padding:0;
+    order:0;
+    outline:0;
+    font-size:100%;
+    vertical-align: baseline;
+    background:transparent; 
+}
+body{
+    font-family:Arial,sans-serif;
+}
